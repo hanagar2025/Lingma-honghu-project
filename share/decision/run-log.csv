@@ -119,3 +119,4 @@ date,session,trigger,planned,started,delay_min,card_step,pushed,run_id
 2026-12-04,intra,schedule,13:30,2026-12-04 14:09:58,40,success,1,47279190693
 2026-12-04,post,schedule,15:40,2026-12-05 00:20:50,521,success,0,47374880498
 2026-12-07,pre,schedule,07:00,2026-12-07 07:07:06,7,success,1,47714222672
+2026-12-07,intra,schedule,13:30,2026-12-07 13:32:47,3,success,1,47757079580
